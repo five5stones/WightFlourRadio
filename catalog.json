@@ -1,0 +1,349 @@
+{
+  "station": "Wight Flour Radio",
+  "tracks": [
+    {
+      "title": "Butter and Windowlight",
+      "filename": "butter-and-windowlight.mp3",
+      "category": "activities",
+      "playlist": "Morning Bake",
+      "source": "btahir/open-lofi",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "First Coffee Thoughts",
+      "filename": "first-coffee-thoughts.mp3",
+      "category": "activities",
+      "playlist": "Morning Bake",
+      "source": "btahir/open-lofi",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "Kettle Before Work",
+      "filename": "kettle-before-work.mp3",
+      "category": "activities",
+      "playlist": "Morning Bake",
+      "source": "btahir/open-lofi",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "Pancakes in the Sun",
+      "filename": "pancakes-in-the-sun.mp3",
+      "category": "activities",
+      "playlist": "Morning Bake",
+      "source": "btahir/open-lofi",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "Exhale the Morning",
+      "filename": "exhale-the-morning.mp3",
+      "category": "activities",
+      "playlist": "Morning Bake",
+      "source": "btahir/open-lofi",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "Sunday Light Through Lace",
+      "filename": "sunday-light-through-lace.mp3",
+      "category": "activities",
+      "playlist": "Morning Bake",
+      "source": "btahir/open-lofi",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "Morning Pages",
+      "filename": "morning-pages.mp3",
+      "category": "activities",
+      "playlist": "Morning Bake",
+      "source": "btahir/open-lofi",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "Fieldnotes at Dawn",
+      "filename": "fieldnotes-at-dawn.mp3",
+      "category": "seasonal-weather",
+      "playlist": "Morning Bake",
+      "source": "btahir/open-lofi",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "Ashes in the Coffee Cup",
+      "filename": "ashes-in-the-coffee-cup.mp3",
+      "category": "jazzhop",
+      "playlist": "Coffee and Conversation",
+      "source": "btahir/open-lofi",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "Breezy Afternoon Terrace",
+      "filename": "breezy-afternoon-terrace.mp3",
+      "category": "jazzhop",
+      "playlist": "Coffee and Conversation",
+      "source": "btahir/open-lofi",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "Candlelit at 70 BPM",
+      "filename": "candlelit-at-70-bpm.mp3",
+      "category": "jazzhop",
+      "playlist": "Coffee and Conversation",
+      "source": "btahir/open-lofi",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "Harbor Before Words",
+      "filename": "harbor-before-words.mp3",
+      "category": "jazzhop",
+      "playlist": "Coffee and Conversation",
+      "source": "btahir/open-lofi",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "Linen and Limoncello",
+      "filename": "linen-and-limoncello.mp3",
+      "category": "jazzhop",
+      "playlist": "Coffee and Conversation",
+      "source": "btahir/open-lofi",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "Rain on the Boulevard",
+      "filename": "rain-on-the-boulevard.mp3",
+      "category": "jazzhop",
+      "playlist": "Coffee and Conversation",
+      "source": "btahir/open-lofi",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "Dust and Hardcovers",
+      "filename": "dust-and-hardcovers.mp3",
+      "category": "jazzhop",
+      "playlist": "Coffee and Conversation",
+      "source": "btahir/open-lofi",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "Saxophone in the Rain",
+      "filename": "saxophone-in-the-rain.mp3",
+      "category": "jazzhop",
+      "playlist": "Coffee and Conversation",
+      "source": "btahir/open-lofi",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "Grandmas Kitchen on Sunday",
+      "filename": "grandmas-kitchen-on-sunday.mp3",
+      "category": "funk-soul",
+      "playlist": "Lunchtime Nammet",
+      "source": "btahir/open-lofi",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "Dusty Jukebox Heart",
+      "filename": "dusty-jukebox-heart.mp3",
+      "category": "funk-soul",
+      "playlist": "Lunchtime Nammet",
+      "source": "btahir/open-lofi",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "Peach Cobbler Static",
+      "filename": "peach-cobbler-static.mp3",
+      "category": "funk-soul",
+      "playlist": "Lunchtime Nammet",
+      "source": "btahir/open-lofi",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "Motel Soul Radio",
+      "filename": "motel-soul-radio.mp3",
+      "category": "funk-soul",
+      "playlist": "Lunchtime Nammet",
+      "source": "btahir/open-lofi",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "Burnt Sunset Groove",
+      "filename": "burnt-sunset-groove.mp3",
+      "category": "funk-soul",
+      "playlist": "Lunchtime Nammet",
+      "source": "btahir/open-lofi",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "Basement Groove 86",
+      "filename": "basement-groove-86.mp3",
+      "category": "funk-soul",
+      "playlist": "Lunchtime Nammet",
+      "source": "btahir/open-lofi",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "Summer Curbside Glow",
+      "filename": "summer-curbside-glow.mp3",
+      "category": "funk-soul",
+      "playlist": "Lunchtime Nammet",
+      "source": "btahir/open-lofi",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "Cafe Da Tarde",
+      "filename": "cafe-da-tarde.mp3",
+      "category": "hybrid",
+      "playlist": "Lunchtime Nammet",
+      "source": "btahir/open-lofi",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "Porchlight Golden Hour",
+      "filename": "porchlight-golden-hour.mp3",
+      "category": "chillhop",
+      "playlist": "Afternoon Tea",
+      "source": "btahir/open-lofi",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "Window Seat Daydream",
+      "filename": "window-seat-daydream.mp3",
+      "category": "chillhop",
+      "playlist": "Afternoon Tea",
+      "source": "btahir/open-lofi",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "Soft Gold Sky",
+      "filename": "soft-gold-sky.mp3",
+      "category": "chillhop",
+      "playlist": "Afternoon Tea",
+      "source": "btahir/open-lofi",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "A Taste of Spring",
+      "filename": "a-taste-of-spring.mp3",
+      "category": "seasonal-weather",
+      "playlist": "Afternoon Tea",
+      "source": "btahir/open-lofi",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "Hammock in the Shade",
+      "filename": "hammock-in-the-shade.mp3",
+      "category": "seasonal-weather",
+      "playlist": "Afternoon Tea",
+      "source": "btahir/open-lofi",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "Picnic Polaroids",
+      "filename": "picnic-polaroids.mp3",
+      "category": "seasonal-weather",
+      "playlist": "Afternoon Tea",
+      "source": "btahir/open-lofi",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "Petals in the Breeze",
+      "filename": "petals-in-the-breeze.mp3",
+      "category": "seasonal-weather",
+      "playlist": "Afternoon Tea",
+      "source": "btahir/open-lofi",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "Mist Over Green Fields",
+      "filename": "mist-over-green-fields.mp3",
+      "category": "seasonal-weather",
+      "playlist": "Afternoon Tea",
+      "source": "btahir/open-lofi",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "Droopy Socks Blues",
+      "filename": "duru-zoneout-05-droopy-socks-blues.mp3",
+      "playlist": "Coffee and Conversation",
+      "source": "uncle-sheepsky/duru-ai-cc0-bgm",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "Sleepy Bossa",
+      "filename": "duru-zoneout-06-sleepy-bossa.mp3",
+      "playlist": "Coffee and Conversation",
+      "source": "uncle-sheepsky/duru-ai-cc0-bgm",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "Tummy-Rumble Calypso",
+      "filename": "duru-zoneout-08-tummyrumble-calypso.mp3",
+      "playlist": "Lunchtime Nammet",
+      "source": "uncle-sheepsky/duru-ai-cc0-bgm",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "Warm Milk Nocturne",
+      "filename": "duru-zoneout-11-warm-milk-nocturne.mp3",
+      "playlist": "Afternoon Tea",
+      "source": "uncle-sheepsky/duru-ai-cc0-bgm",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "Hop-Hop Slip Jig",
+      "filename": "duru-zoneout-12-hophop-slip-jig.mp3",
+      "playlist": "Morning Bake",
+      "source": "uncle-sheepsky/duru-ai-cc0-bgm",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "Crumbly Charleston",
+      "filename": "duru-zoneout-13-crumbly-charleston.mp3",
+      "playlist": "Lunchtime Nammet",
+      "source": "uncle-sheepsky/duru-ai-cc0-bgm",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    },
+    {
+      "title": "Template Montuno",
+      "filename": "duru-bed-colorkit-template.mp3",
+      "playlist": "Lunchtime Nammet",
+      "source": "uncle-sheepsky/duru-ai-cc0-bgm",
+      "license": "CC0-1.0",
+      "status": "pending_review"
+    }
+  ]
+}
